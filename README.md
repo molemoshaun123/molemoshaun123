@@ -53,6 +53,13 @@ I am preparing to step into entry-level and graduate opportunities in IT support
 
 ## Featured Projects
 
+### [E-Commerce Sales & Customer Retention Analysis](https://github.com/molemoshaun123/ecommerce-sql-powerbi-analysis)
+End-to-end data analytics project examining ~100,000 real-world orders from the Brazilian E-Commerce Public Dataset (Olist).
+- Built a normalized PostgreSQL 18 database and wrote analytical SQL queries (CTEs, window functions, `LAG()`) to uncover revenue peaks and regional delivery SLA bottlenecks.
+- Developed modular Python (`pandas`) ETL scripts for data cleaning, datetime validation, and multi-table aggregation.
+- Designed a Power BI Desktop data model with dynamic DAX measures (`Total Revenue`, `Total Orders`, `Average Order Value`, `Avg Delivery Days`).
+- Stack: PostgreSQL, Python (pandas), Power BI, and DAX.
+
 ### [AI Workshop Management System](https://github.com/molemoshaun123/AI-WORKSHOP) | [Live Demo](https://ai-workshop-21js.vercel.app)
 A full-stack web platform built for vehicle repair shops.
 - Workshop owners get a private portal to track parts stock and jobs.
