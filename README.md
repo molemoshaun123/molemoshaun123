@@ -3,7 +3,7 @@
 Final-Year Student at the University of Limpopo  
 Double-Major in Computer Science & Statistics
 
-[Live Portfolio](https://molemoshaun123.github.io/portfolio/) | [TryHackMe Profile (94-Day Streak)](https://tryhackme.com/p/molemoshaun373) | [Email Me](mailto:molemoshaun373@gmail.com)
+[Live Portfolio](https://molemoshaun123.github.io/portfolio/) | [TryHackMe Profile (94-Day Longest Streak)](https://tryhackme.com/p/molemoshaun373) | [Email Me](mailto:molemoshaun373@gmail.com)
 
 ---
 
@@ -13,7 +13,7 @@ I am a final-year Mathematical Science student at the University of Limpopo. I l
 
 - **Campus Leadership:** I work as a Student Laboratory Supervisor and Lab Assistant. I keep our computer labs updated, manage student logins on Active Directory, and sit down with students to help them write code and fix bugs in C++, Java, and SQL.
 - **Building Web Apps:** I create full-stack web applications that solve real-life problems and connect to cloud databases.
-- **Cybersecurity Practice:** I am passionate about network defense and ethical hacking. I practice every day on TryHackMe (proud of my active 94-day streak!) and share notes on packet analysis and Linux in my public repos.
+- **Cybersecurity Practice:** I am passionate about network defense and ethical hacking. I practice on TryHackMe (reached a 94-day longest streak) and share notes on packet analysis and Linux in my public repos.
 - **Working with Data:** With my major in Statistics, I use SAS, SPSS, and Python to clean data, run hypothesis tests, and understand the numbers behind complex problems.
 
 I am preparing to step into entry-level and graduate opportunities in IT support, software development, data analysis, database administration, and cybersecurity.
@@ -83,7 +83,7 @@ Accessible web project built to support students with learning differences, part
 
 ### [Cybersecurity Journey](https://github.com/molemoshaun123/Cybersecurity-Journey-00)
 My open learning log where I document hands-on security labs, Linux terminal commands, and Wireshark packet captures.
-- Active on [TryHackMe](https://tryhackme.com/p/molemoshaun373) with an unbroken 94-day learning streak.
+- Practised on [TryHackMe](https://tryhackme.com/p/molemoshaun373) with a 94-day longest learning streak.
 
 ---
 
