@@ -11,7 +11,7 @@ Double-Major in Computer Science & Statistics
 
 I am a final-year Mathematical Science student at the University of Limpopo. I love working with technology in hands-on ways:
 
-- **Campus Leadership:** I work as a Student Laboratory Supervisor and Lab Assistant. I keep our computer labs updated, manage student logins on Active Directory, and sit down with students to help them write code and fix bugs in C++, Java, and SQL.
+- **Campus Leadership:** I worked as a Student Laboratory Supervisor and Lab Assistant. I keep our computer labs updated, manage student logins on Active Directory, and sit down with students to help them write code and fix bugs in C++, Java, and SQL.
 - **Building Web Apps:** I create full-stack web applications that solve real-life problems and connect to cloud databases.
 - **Cybersecurity Practice:** I am passionate about network defense and ethical hacking. I practice on TryHackMe (reached a 94-day longest streak) and share notes on packet analysis and Linux in my public repos.
 - **Working with Data:** With my major in Statistics, I use SAS, SPSS, and Python to clean data, run hypothesis tests, and understand the numbers behind complex problems.
